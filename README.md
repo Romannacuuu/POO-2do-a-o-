@@ -1,2 +1,2 @@
-# POO-2do-a-o-
+# POO-2do-año
 Actividades prácticas 2026
